@@ -1,0 +1,1 @@
+![](https://harperdbhelp.zendesk.com/hc/article_attachments/115017370508/Auth_How_to_diagram.png)
